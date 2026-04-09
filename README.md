@@ -14,7 +14,6 @@ Project Structure
 -----------------
 injector64.cpp   - DLL injector (loader)
 hook64.cpp       - Injected DLL (payload)
-README.md        - This file
 
 How to Build
 ------------
